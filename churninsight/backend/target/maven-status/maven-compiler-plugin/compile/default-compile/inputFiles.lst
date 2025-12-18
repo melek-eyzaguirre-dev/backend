@@ -1,0 +1,14 @@
+e:\proyectos\alura\hacakton\churninsight\backend\src\main\java\com\churninsight\config\WebClientConfig.java
+e:\proyectos\alura\hacakton\churninsight\backend\src\main\java\com\churninsight\controller\CustomerController.java
+e:\proyectos\alura\hacakton\churninsight\backend\src\main\java\com\churninsight\controller\PredictionController.java
+e:\proyectos\alura\hacakton\churninsight\backend\src\main\java\com\churninsight\dto\CustomerDTO.java
+e:\proyectos\alura\hacakton\churninsight\backend\src\main\java\com\churninsight\dto\PredictionDTO.java
+e:\proyectos\alura\hacakton\churninsight\backend\src\main\java\com\churninsight\dto\PredictionRequestDTO.java
+e:\proyectos\alura\hacakton\churninsight\backend\src\main\java\com\churninsight\dto\PredictionStatsDTO.java
+e:\proyectos\alura\hacakton\churninsight\backend\src\main\java\com\churninsight\entity\Customer.java
+e:\proyectos\alura\hacakton\churninsight\backend\src\main\java\com\churninsight\entity\Prediction.java
+e:\proyectos\alura\hacakton\churninsight\backend\src\main\java\com\churninsight\repository\CustomerRepository.java
+e:\proyectos\alura\hacakton\churninsight\backend\src\main\java\com\churninsight\repository\PredictionRepository.java
+e:\proyectos\alura\hacakton\churninsight\backend\src\main\java\com\churninsight\service\CustomerService.java
+e:\proyectos\alura\hacakton\churninsight\backend\src\main\java\com\churninsight\service\PredictionService.java
+e:\proyectos\alura\hacakton\churninsight\backend\src\main\java\com\churninsight\util\TelcoCSVParser.java

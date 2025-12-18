@@ -1,0 +1,52 @@
+-------------------------------------------------------------------------------
+Test set: com.churninsight.service.CustomerServiceTest
+-------------------------------------------------------------------------------
+Tests run: 14, Failures: 0, Errors: 6, Skipped: 0, Time elapsed: 0.849 s <<< FAILURE! - in com.churninsight.service.CustomerServiceTest
+testGetChurnedCustomers  Time elapsed: 0.005 s  <<< ERROR!
+java.lang.Error: 
+Unresolved compilation problems: 
+	The method setChurn(String) in the type Customer is not applicable for the arguments (boolean)
+	The method setChurn(String) in the type Customer is not applicable for the arguments (boolean)
+
+	at com.churninsight.service.CustomerServiceTest.testGetChurnedCustomers(CustomerServiceTest.java:335)
+
+testGetCustomerById_Success  Time elapsed: 0.002 s  <<< ERROR!
+java.lang.Error: 
+Unresolved compilation problems: 
+	The method setId(UUID) in the type Customer is not applicable for the arguments (long)
+	The method findById(UUID) in the type CrudRepository<Customer,UUID> is not applicable for the arguments (long)
+
+	at com.churninsight.service.CustomerServiceTest.testGetCustomerById_Success(CustomerServiceTest.java:154)
+
+testSearchCustomers_Success  Time elapsed: 0.001 s  <<< ERROR!
+java.lang.Error: 
+Unresolved compilation problem: 
+	The method id(UUID) in the type Customer.CustomerBuilder is not applicable for the arguments (long)
+
+	at com.churninsight.service.CustomerServiceTest.createTestCustomer(CustomerServiceTest.java:73)
+	at com.churninsight.service.CustomerServiceTest.testSearchCustomers_Success(CustomerServiceTest.java:286)
+
+testGetActiveCustomers  Time elapsed: 0.001 s  <<< ERROR!
+java.lang.Error: 
+Unresolved compilation problems: 
+	The method setChurn(String) in the type Customer is not applicable for the arguments (boolean)
+	The method setChurn(String) in the type Customer is not applicable for the arguments (boolean)
+
+	at com.churninsight.service.CustomerServiceTest.testGetActiveCustomers(CustomerServiceTest.java:359)
+
+testGetAllCustomers_Success  Time elapsed: 0.001 s  <<< ERROR!
+java.lang.Error: 
+Unresolved compilation problem: 
+	The method id(UUID) in the type Customer.CustomerBuilder is not applicable for the arguments (long)
+
+	at com.churninsight.service.CustomerServiceTest.createTestCustomer(CustomerServiceTest.java:73)
+	at com.churninsight.service.CustomerServiceTest.testGetAllCustomers_Success(CustomerServiceTest.java:105)
+
+testGetCustomerByCustomerId_Success  Time elapsed: 0.001 s  <<< ERROR!
+java.lang.Error: 
+Unresolved compilation problem: 
+	The method id(UUID) in the type Customer.CustomerBuilder is not applicable for the arguments (long)
+
+	at com.churninsight.service.CustomerServiceTest.createTestCustomer(CustomerServiceTest.java:73)
+	at com.churninsight.service.CustomerServiceTest.testGetCustomerByCustomerId_Success(CustomerServiceTest.java:189)
+
